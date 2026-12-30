@@ -69,48 +69,48 @@ This is what your LA Executive spent directly.  All other
 expenses were incurred by subcommittees, mostly conferences:
 
 ```
-  Division Category                  25/26    25/26    26/27
-                                    Budget  Actuals   Budget
-  ------------------------------   -------  -------  -------
-  Operating
-    Accounting Costs                10,000    8,928   10,000
-    Advertising & Marketing          1,000        0    1,000
-    Cloud (GitHub, Phone, Video)     1,500      976    1,500
-    Face-to-Face Meetings                0    3,869    4,000
-    Government Fees & Charges        1,000      219    1,000
-    Insurance                        7,000    5,525    7,000
-    Interest / Fees / Merchant       3,000      123    3,000
-    Employee Assistance Program      2,000        0    2,000
-    Postage & Printing               1,000      408    1,000
-    Professional Services            1,000        0    1,000
-    Rewards and Recognition          2,000        0    2,000
-      ... subtotal LA Exec          29,500   20,049   33,500
+Division Category    25/26    25/26    26/27
+                    Budget  Actuals   Budget
+-----------------  -------  -------  -------
+Operating
+  Acc'ting Costs    10,000    8,928   10,000
+  Advertising        1,000        0    1,000
+  Cloud services     1,500      976    1,500
+  F2F Meetings           0    3,869    4,000
+  Governmet Fees     1,000      219    1,000
+  Insurance          7,000    5,525    7,000
+  Interest & Fees    3,000      123    3,000
+  Empl. Ass't Prog.  2,000        0    2,000
+  Postage & Printing 1,000      408    1,000
+  Prof. Services     1,000        0    1,000
+  Rewards            2,000        0    2,000
+   ... subt. Exec   29,500   20,049   33,500
 
-  TechTeam
-    Face-to-Face Meeting                 0        0        0
-    Server maintenance                   0        0        0
-    Fees, APNIC, Domains, SSL        5,000    2,829    5,000
-    Hardware                         5,000       94    5,000
-      ... subtotal of TechTeam      10,000    2,923   10,000
+TechTeam
+  F2F Meeting            0        0        0
+  Server maintenance     0        0        0
+  Fees               5,000    2,829    5,000
+  Hardware           5,000       94    5,000
+   ... subt. Tech   10,000    2,923   10,000
 
-  LA Overheads
-    ... total                       39,500   22,972   43,500
-    ... % of income                           2.82%
-                                    ======   ======   ======
+LA Overheads
+  ... total         39,500   22,972   43,500
+  ... % of income    2.82%
+                    ======   ======   ======
 
-  Conf Steering
-    Bid Review                           0        0        0
-    Chair gifts                          0        0        0
-    Ghosts Conference Drinks             0        0        0
-    Session Selection                    0        0        0
-      ... subtotal of Conf Steering      0        0        0
+Conf Steering
+  Bid Review             0        0        0
+  Chair gifts            0        0        0
+  Ghosts                 0        0        0
+  Session Selection      0        0        0
+    ... subt. Steering   0        0        0
 
-  Other
-    Sponsorship, donations & grants 30,000    9,664        0
-    Foreign Exchange (Gains)/Losses      0   17,805        0
-                                    ======   ======   ======
-                                    69,500   50,440   43,500
-                                    ======   ======   ======
+Other
+  Grants, etc.      30,000    9,664        0
+  F. Ex (gain)/loss      0   17,805        0
+                    ======   ======   ======
+                    69,500   50,440   43,500
+                    ======   ======   ======
 ```
 
 Foreign exchange gains and losses can't be predicted, so we
